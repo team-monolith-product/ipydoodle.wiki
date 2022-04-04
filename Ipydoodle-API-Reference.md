@@ -1,12 +1,16 @@
+# **Ipydoodle API Refrence**
+
+<br>
+
 본 API는 ipycanvas에서 파생된 교육용 2D 시각화 라이브러리입니다.
 
 ipydoodle을 통해 학생들이 더욱 친숙하게 파이썬을 배우는 것을 목표로 합니다.
 
----
-
 <br>
 
-### 좌표계
+## 좌표계
+
+<br>
 
 ipydoodle에서 사용하는 좌표계는 ipycanvas와는 다릅니다.
 
@@ -16,7 +20,9 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 <br>
 
-### World
+## World
+
+<br>
 
 **class ipydoodle.World(kwargs)**
 
@@ -32,7 +38,9 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 <br>
 
-### WorldObject
+## WorldObject
+
+<br>
 
 **class ipydoodle.Box(world=None, x=None, y=None, width=None, height=None, color=[0,0,0], alpha=1)**
 
