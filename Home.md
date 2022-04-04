@@ -1,1 +1,5 @@
-Welcome to the ipydoodle wiki!
+
+본 API는 ipycanvas에서 파생된 교육용 2D 시각화 라이브러리입니다.
+
+ipydoodle을 통해 학생들이 더욱 친숙하게 파이썬을 배우는 것을 목표로 합니다.
+
