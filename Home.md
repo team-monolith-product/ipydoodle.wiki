@@ -16,6 +16,8 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 <br>
 
+### World
+
 **class ipydoodle.World(kwargs)**
 
 여러가지 World Object 들을 만들고 움직일 수 있는 World widget을 만듭니다.
@@ -29,6 +31,8 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 > • **color** (list) - 길이가 3인 리스트로 World의 배경색입니다. 기본 값은 \[0,0,0](흰색)입니다.
 
 <br>
+
+### WorldObject
 
 **class ipydoodle.Box(world=None, x=None, y=None, width=None, height=None, color=[0,0,0], alpha=1)**
 
