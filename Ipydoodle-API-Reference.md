@@ -27,7 +27,7 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 > • **color** (list) - 길이가 3인 리스트로 World의 배경색입니다. 기본 값은 \[0,0,0](흰색)입니다.
 
-![무야호](https://user-images.githubusercontent.com/48512720/161685284-3fe5d82d-b8d9-48f5-9fba-3f2dddea6e2a.png "무야호")
+![world 예시](https://user-images.githubusercontent.com/48512720/161685284-3fe5d82d-b8d9-48f5-9fba-3f2dddea6e2a.png)
 
 <br>
 
@@ -43,6 +43,8 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 `color`는 길이가 3인 list입니다. 각각 빨강, 초록, 파랑의 정도를 나타내며 0\~255 사이의 값을 가집니다. <br>
 `alpha`는 0~1사이의 숫자로 alpha channel value(투명도)를 나타냅니다.
 
+![image](https://user-images.githubusercontent.com/48512720/161685857-b640ccce-19bc-48d7-bbc1-1f25d9008906.png)
+
 <br>
 
 **class ipydoodle.Line(world=None, x1=None, y1=None, x2=None, y2=None, color=[0,0,0], alpha=1)**
@@ -53,6 +55,8 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 `color`는 길이가 3인 list입니다. 각각 빨강, 초록, 파랑의 정도를 나타내며 0\~255 사이의 값을 가집니다.<br>
 `alpha`는 0~1사이의 숫자로 alpha channel value(투명도)를 나타냅니다.<br>
 
+![image](https://user-images.githubusercontent.com/48512720/161685760-0db20796-1317-4032-936b-1e80da54d2a9.png)
+
 <br>
 
 **class ipydoodle.Circle(world=None, x=None, y=None, radius=None, color=[0,0,0], alpha=1)**
@@ -62,3 +66,7 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 `x`, `y`, `radius`는 float 타입으로 주어져야 합니다. 각각의 값들이 None 이라면 정해진 기본값으로 설정됩니다. 기본값은 각각 (0,0,50) 입니다. <br>
 `color`는 길이가 3인 list입니다. 각각 빨강, 초록, 파랑의 정도를 나타내며 0\~255 사이의 값을 가집니다. <br>
 `alpha`는 0~1사이의 숫자로 alpha channel value(투명도)를 나타냅니다.
+
+![image](https://user-images.githubusercontent.com/48512720/161685925-739fca93-ffe8-4204-9f28-fa7719a6262b.png)
+
+
