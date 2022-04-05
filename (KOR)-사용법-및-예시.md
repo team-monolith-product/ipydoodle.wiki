@@ -123,7 +123,7 @@ ipydoodle의 모든 object들의 위치나 크기는 해당 속성에 접근하�
 
 가장 기본적으로 아래의 예시와 같이 object를 움직일 수 있습니다.
 
-```
+```python
 from ipydoodle import *
 import time
 
@@ -136,3 +136,6 @@ for i in range(250):
     circle.x = circle.x + 160*dt
     time.sleep(dt)
 ```
+
+![ezgif-5-c91a9b64fa](https://user-images.githubusercontent.com/48512720/161708950-bcf975c2-0100-474e-92ac-0456ecc70976.gif)
+
