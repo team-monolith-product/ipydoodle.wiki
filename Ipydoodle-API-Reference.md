@@ -27,6 +27,8 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 > • **color** (list) - 길이가 3인 리스트로 World의 배경색입니다. 기본 값은 \[0,0,0](흰색)입니다.
 
+![무야호](https://user-images.githubusercontent.com/48512720/161685284-3fe5d82d-b8d9-48f5-9fba-3f2dddea6e2a.png "무야호")
+
 <br>
 
 ## WorldObject
