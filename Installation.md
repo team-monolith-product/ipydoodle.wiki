@@ -1,4 +1,3 @@
-# Installation
 
 ### Using pip
 
