@@ -56,11 +56,11 @@ World의 중심을 (0,0)으로 하여 우측, 위측 방향으로 갈 수록 좌
 
 박스는 다양한 색과 크기로 다양한 위치에 만들 수 있습니다.
 
-박스 object의 x, y, width, height, color, alpha 속성을 조절할 수 있습니다.
+박스 object의 `x`, `y`, `width`, `height`, `color`, `alpha` 속성을 조절할 수 있습니다.
 
-x,y는 각각 박스 중심의 x,y좌표를 나타내고 width와 height는 박스의 가로와 세로 길이를 나타냅니다. color는 박스의 색, alpha는 박스의 투명도를 나타냅니다.
+`x`,`y`는 각각 박스 중심의 x,y좌표를 나타내고 `width`와 `height`는 박스의 가로와 세로 길이를 나타냅니다. `color`는 박스의 색, `alpha`는 박스의 투명도를 나타냅니다.
 
-x,y를 설정하지 않으면 자동으로 (0,0)으로 설정됩니다.
+`x`,`y`를 설정하지 않으면 자동으로 (0,0)으로 설정됩니다.
 
 ```python
 import time
@@ -99,9 +99,9 @@ Line(x1 = 100, y1 = 100, x2 = -100, y2 = 100, color = [0,0,255])
 
 다양한 크기와 색을 가진 원을 다양한 위치에 만들 수 있습니다.
 
-Circle object는 x, y, radius, color, alpha의 속성을 가집니다.
+Circle object는 `x`, `y`, `radius`, `color`, `alpha`의 속성을 가집니다.
 
-x와 y는 각각 원의 중심의 좌표를 나타내고 radius는 반지름, color는 원의 색, alpha는 투명도를 나타냅니다.
+`x`와 `y`는 각각 원의 중심의 좌표를 나타내고 `radius`는 반지름, `color`는 원의 색, `alpha`는 투명도를 나타냅니다.
 
 ```python
 from ipydoodle import *
@@ -117,4 +117,22 @@ Circle()
 ![image](https://user-images.githubusercontent.com/48512720/161705503-acbcb6d2-81ce-4b40-a374-453abf5389f0.png)
 
 # 물체 움직이기
-ipydoodle에서는 반복문을 사용해 간단하게 object들이 움직이는 애니메이션을 만들 수 있습니다.
+**ipydoodle**에서는 반복문(for, while)과 **time** 라이브러리의 **sleep** 함수를 사용해 간단하게 object들이 움직이는 애니메이션을 만들 수 있습니다.
+
+ipydoodle의 모든 object들의 위치나 크기는 해당 속성에 접근하여 간단하게 바꿀 수 있습니다.
+
+가장 기본적으로 아래의 예시와 같이 object를 움직일 수 있습니다.
+
+```
+from ipydoodle import *
+import time
+
+dt = 0.01
+
+world = World()
+circle = Circle(x = -200, y = 0)
+
+for i in range(250):
+    circle.x = circle.x + 160*dt
+    time.sleep(dt)
+```
